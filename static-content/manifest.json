@@ -5,7 +5,7 @@
   "content_notice": "",
   "eventServerUrl": false,
   "routes": {
-    "/": "sba/mh_sba"
+    "/": "sba/mhs_sba"
   },
   "title": "Where Did the Food Go? (SBA preview)"
 }
