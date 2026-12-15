@@ -1,0 +1,24 @@
+{
+  "activities": {
+    "sba/mh_sba": {
+      "availableVariants": {
+        "en-Latn-US": "supported"
+      },
+      "category": "maple_hollow",
+      "description": {
+        "en-Latn-US": "Where Did the Food Go? The Maple Hollow compost decision. A grade 5 integrated science, mathematics and ELA scenario-based assessment in two sessions. On their school's Green Team, students explain why the compost pile shrank while a sealed jar of the same scraps never changed weight, check bin volumes and a flyer's claims, weigh two conflicting accounts, choose a bin, and write and revise a recommendation letter to the principal, copied to the neighbor who complained."
+      },
+      "editPath": "mh_sba.olx",
+      "editSource": "file:content",
+      "id": "sba/mh_sba",
+      "index": 90,
+      "role": "activity",
+      "status": "usable",
+      "tag": "Cast",
+      "title": {
+        "en-Latn-US": "Where Did the Food Go? The Maple Hollow compost decision"
+      }
+    }
+  },
+  "ok": true
+}
